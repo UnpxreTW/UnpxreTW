@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="130">
+<title>koine</title>
+<style><![CDATA[.pg{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei","Segoe UI",Helvetica,Arial,sans-serif;color:#1f2328;box-sizing:border-box;-webkit-font-smoothing:antialiased}
+.pg *{box-sizing:border-box;margin:0;padding:0}
+.hd{text-align:center;padding-top:0}.hd h1{font-size:34px;line-height:1.2;font-weight:700}.hd p{font-size:17px;line-height:1.5;color:#59636e;margin-top:6px}
+.t{padding:26px 0 0}.t h2{font-size:20px;line-height:1.3;font-weight:700}.t p{font-size:14px;line-height:1.5;color:#59636e;margin-top:4px}
+.c{height:100%;border:1px solid #d1d9e0;border-radius:12px;background:#ffffff;padding:14px 16px}.c b{display:block;font-size:16px;line-height:1.35;font-weight:600;overflow-wrap:anywhere}.c p{font-size:14px;line-height:1.55;color:#59636e;margin-top:4px}
+.w{height:100%;display:flex;flex-direction:column}.w .t{flex:none;height:0px}.w .c{flex:1;height:auto;min-height:0}
+.r{height:100%;border-top:1px solid #d1d9e0;display:flex;gap:12px;padding:12px 0}.r.s{border-top:0;padding-top:0}.r>div:first-child{flex:none;width:39%}.r h2.one{white-space:nowrap;font-size:13.5px;line-height:20px}.r h2{font-size:15px;line-height:1.35;font-weight:700;margin-bottom:4px}.r .q{font-size:12.5px;line-height:1.5;color:#59636e}.r .c{flex:1;min-width:0;height:auto;padding:10px 12px}.r .c b{font-size:15px}.r .c p{font-size:13px;line-height:1.5}
+.ft{padding-top:16px;font-size:15px;line-height:1.5;color:#59636e}.ft b{color:#1f2328;font-weight:600}
+.pg{width:100%;height:130px}
+.o{position:relative;width:100%;height:130px;overflow:hidden}
+.f{display:flex;flex-wrap:wrap;align-content:flex-start;width:8.6em;font:20px monospace}
+.k{flex:none;height:130px;white-space:nowrap;visibility:hidden}.k input{all:unset;font:20px monospace;letter-spacing:1em}
+.m{flex:none;width:1px;height:130px}.m>.pg{position:absolute;left:0}.m>.en{margin-top:-130px}]]></style>
+<switch>
+<foreignObject systemLanguage="zh" width="100%" height="130">
+<div xmlns="http://www.w3.org/1999/xhtml">
+<div class="pg zh " lang="zh-Hant-TW">
+<div style="height:100%;padding:0">
+<div class="r">
+<div>
+<h2 class="one">App 開發</h2>
+</div>
+<div class="c">
+<b>Koine</b>
+<p>在 Safari 裡翻譯網頁，不經過雲端。</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</foreignObject>
+<foreignObject width="100%" height="130">
+<div xmlns="http://www.w3.org/1999/xhtml" class="o">
+<div class="f">
+<div class="k"><input type="submit"/><input type="reset"/></div>
+<div class="m">
+<div class="pg zh " lang="zh-Hant-TW">
+<div style="height:100%;padding:0">
+<div class="r">
+<div>
+<h2 class="one">App 開發</h2>
+</div>
+<div class="c">
+<b>Koine</b>
+<p>在 Safari 裡翻譯網頁，不經過雲端。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="pg en " lang="en">
+<div style="height:100%;padding:0">
+<div class="r">
+<div>
+<h2 class="one">App Development</h2>
+</div>
+<div class="c">
+<b>Koine</b>
+<p>Translates web pages right in Safari, without the cloud.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</foreignObject>
+</switch>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -2 292 92" x="0" y="40" width="104" height="33" role="img" aria-label="Swift All">
+<defs><linearGradient id="sa-g" gradientUnits="userSpaceOnUse" x1="0" y1="10" x2="290" y2="70"><stop offset="0" stop-color="#ff9f0a"/><stop offset=".55" stop-color="#f05238"/><stop offset="1" stop-color="#ff5c8a"/></linearGradient></defs>
+<style>
+.sa-k{fill:none;stroke:url(#sa-g);stroke-width:6.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1.02 2}
+.sa-cut{stroke:#8a9099;stroke-width:5}.sa-on,.sa-cut{opacity:0}
+@media (prefers-reduced-motion:no-preference){.sa-on,.sa-cut{opacity:1}
+.sa-s0{animation:sa-draw 0.42s cubic-bezier(.45,.05,.4,1) 0.15s both}
+.sa-s1{animation:sa-draw 1.05s cubic-bezier(.45,.05,.4,1) 0.60s both}
+.sa-s2{animation:sa-draw 0.06s cubic-bezier(.45,.05,.4,1) 1.69s both}
+.sa-s3{animation:sa-draw 0.14s cubic-bezier(.45,.05,.4,1) 1.79s both}
+.sa-s4{animation:sa-draw 0.14s cubic-bezier(.45,.05,.4,1) 1.97s both}
+.sa-s5{animation:sa-draw 0.42s cubic-bezier(.45,.05,.4,1) 2.19s both,out .28s ease-in 3.72s forwards}
+.sa-s6{animation:sa-draw 0.55s cubic-bezier(.45,.05,.4,1) 2.64s both,out .28s ease-in 3.72s forwards}
+.sa-s7{animation:sa-draw 0.26s cubic-bezier(.45,.05,.4,1) 3.51s both,out .28s ease-in 3.72s forwards}
+.sa-s8{animation:sa-draw 0.85s cubic-bezier(.45,.05,.4,1) 3.92s both}
+.sa-s9{animation:sa-draw 0.16s cubic-bezier(.45,.05,.4,1) 4.80s both}}
+@keyframes sa-draw{0%{stroke-dashoffset:1.03;visibility:hidden}1%{visibility:visible}100%{stroke-dashoffset:0}}
+@keyframes out{to{opacity:0}}
+</style>
+<path class="sa-k sw sa-s0" pathLength="1" d="M31 17C27 7 9 7 9 20C9 33 31 32 30 47C29 62 9 63 4 51"/>
+<path class="sa-k sw sa-s1" pathLength="1" d="M37 34C38 48 40 60 47 60C54 60 57 46 57 34C57 49 59 60 66 60C74 60 77 47 75 34C77 40 83 39 88 34C86 45 84 60 92 60C102 60 122 24 116 11C111 3 107 26 107 48C107 68 106 85 100 85C93 85 100 62 122 51C130 46 135 30 137 14C134 32 130 60 139 60C144 60 148 55 151 50"/>
+<path class="sa-k sw sa-s2" pathLength="1" d="M91 20L91.4 20.4"/>
+<path class="sa-k sw sa-s3" pathLength="1" d="M99 35C108 34 116 34 124 33.500"/>
+<path class="sa-k sw sa-s4" pathLength="1" d="M126 33C133 32 140 32 148 31"/>
+<path class="sa-k sa-on sa-s5" pathLength="1" d="M196 14C176 10 166 58 187 60C209 62 214 18 194 14C198 24 208 25 216 22"/>
+<path class="sa-k sa-on sa-s6" pathLength="1" d="M222 34C223 44 222 52 221 60C223 45 231 32 238 34C245 36 240 60 248 60C254 60 270 47 268 38C265 29 254 38 255 49C256 63 270 62 279 51"/>
+<path class="sa-k sa-cut sa-s7" pathLength="1" d="M168 44C200 33 246 33 284 40"/>
+<path class="sa-k al sa-s8" pathLength="1" d="M174 60C183 48 192 28 199 12C200 28 202 47 207 60C214 62 232 26 227 12C222 4 217 30 218 48C219 60 226 62 232 55C243 42 249 20 245 12C240 4 235 30 236 48C237 60 245 62 253 51"/>
+<path class="sa-k al sa-s9" pathLength="1" d="M182 44C190 41 197 41 204 42"/>
+</svg>
+</svg>
